@@ -94,7 +94,7 @@ const ME = {
   bio2: "Everything I've built since traces back to that obsession. LevelUp gives founders an AI marketing team. Pippin teaches the next generation to build with AI. High Agency connects young operators with mentors. Canary OS protects elderly people from scam calls. Next stop: San Francisco.",
 };
 
-const ROLES = ["Founder & CEO of LevelUp", "Co-founder of Pippin", "Co-founder of High Agency", "Co-founder of Canary OS", "VenturEd Fellow", "Building with AI agents"];
+const ROLES = ["Founder & CEO of LevelUp", "Co-founder of Voca", "Co-founder of Pippin", "Co-founder of High Agency", "Co-founder of Canary OS", "VenturEd Fellow", "Building with AI agents"];
 
 const EDUCATION = [
   { degree: "High School", college: "Metea Valley High School", period: "Aurora, Illinois", note: "Digital Scholar." },
@@ -119,6 +119,17 @@ const EXPERIENCE: Exp[] = [
       "Guardrails-first design: reads platform rules before posting, discloses every time, stops at the first removal",
     ],
     tech: ["AI Agents", "LLMs", "Next.js", "Tailwind CSS", "AI Video", "Publishing APIs"],
+  },
+  {
+    company: "Voca", role: "Co-founder", duration: "Current",
+    color: "#0f7a78",
+    summary: "An iPhone app for practicing public speaking out loud. You talk to Robin, an animated bird who listens and answers back, then get notes drawn from your own words: pace, pauses, filler words, and one thing to try next time.",
+    bullets: [
+      "Launched on the App Store in December 2026",
+      "Five practice rooms: interviews, presentations, speeches, everyday conversation and debate",
+      "Shaped by a survey of 23 student speakers and years of coaching a speech club",
+    ],
+    tech: ["iOS", "Speech AI", "EdTech"],
   },
   {
     company: "Pippin", role: "Co-founder", duration: "Current",
@@ -213,6 +224,7 @@ const CORE_SKILLS = [
 ];
 
 const VENTURE_CHIPS = [
+  { name: "Voca on the App Store", url: "apps.apple.com/us/app/id6824038871" },
   { name: "LevelUp", url: "levelupmarketing.vercel.app" },
   { name: "LevelUp Waitlist", url: "levelup-waitlist.vercel.app" },
   { name: "Pippin", url: "pippin-delta.vercel.app" },
@@ -243,6 +255,12 @@ const FOUNDED: Proj[] = [
 ];
 
 const CO_FOUNDED: Proj[] = [
+  {
+    title: "Voca", sub: "AI public speaking practice · On the App Store", url: "apps.apple.com/us/app/id6824038871",
+    img: "/projects/voca.jpg", preview: "voca",
+    tech: ["iOS", "Speech AI", "EdTech"], color: "#0f7a78", g1: "#1f1f1f", g2: "#063f3f",
+    desc: "Practice interviews, presentations, speeches and debates out loud with Robin, then get specific notes on your pace, pauses and filler words. Free to download on iPhone and iPad.",
+  },
   {
     title: "Pippin", sub: "Duolingo for AI literacy & vibe-coding", url: "pippin-delta.vercel.app",
     img: "/projects/pippin.png", preview: "pippin",
@@ -838,7 +856,7 @@ function Avatar() {
   );
 }
 
-type PreviewKind = "levelup" | "pipeline" | "mindhack" | "pippin" | "highagency" | "canary";
+type PreviewKind = "levelup" | "pipeline" | "mindhack" | "pippin" | "highagency" | "canary" | "voca";
 
 /** Designed stand-ins for the project screenshots, drawn in CSS. */
 function ProjectPreview({ kind }: { kind: PreviewKind }) {
@@ -882,6 +900,12 @@ function ProjectPreview({ kind }: { kind: PreviewKind }) {
       <div className="fd font-black text-white text-[20px] tracking-tight">HIGH <span className="gt">AGENCY</span></div>
       <div className="fm text-[9px] text-slate-400 mt-1">build the thing · don&apos;t just study it</div>
       <div className="mt-2 fm text-[9px] px-2 py-0.5 rounded-full border border-red-500/40 text-red-300">200+ applicants</div>
+    </div>
+  );
+  if (kind === "voca") return (
+    <div className="absolute inset-0 flex flex-col items-center justify-center" style={{ background: "linear-gradient(135deg,#0b1b3a,#0b5f5f)" }}>
+      <div className="font-semibold text-white text-[24px]">Voca</div>
+      <div className="text-[11px] text-white/70 mt-1">Speak like you mean it.</div>
     </div>
   );
   if (kind === "canary") return (
