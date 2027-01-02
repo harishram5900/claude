@@ -1,0 +1,57 @@
+{
+  "weights": 147073,
+  "steps": 1500,
+  "training_messages": 6000,
+  "transformer": {
+    "seen_templates": {
+      "caught": 1.0,
+      "caught_range": [
+        0.9923753814690964,
+        0.9999999999999999
+      ],
+      "false_alarms": 0.0,
+      "false_alarms_range": [
+        0.0,
+        0.007624618530903363
+      ]
+    },
+    "new_templates": {
+      "caught": 1.0,
+      "caught_range": [
+        0.9923753814690964,
+        0.9999999999999999
+      ],
+      "false_alarms": 1.0,
+      "false_alarms_range": [
+        0.9923753814690964,
+        0.9999999999999999
+      ]
+    }
+  },
+  "keyword_list": {
+    "seen_templates": {
+      "caught": 0.36,
+      "caught_range": [
+        0.31914070629947555,
+        0.4029941868891773
+      ],
+      "false_alarms": 0.138,
+      "false_alarms_range": [
+        0.11051755348949738,
+        0.17100267032687666
+      ]
+    },
+    "new_templates": {
+      "caught": 0.12,
+      "caught_range": [
+        0.09437448030757052,
+        0.15142022977591602
+      ],
+      "false_alarms": 0.138,
+      "false_alarms_range": [
+        0.11051755348949738,
+        0.17100267032687666
+      ]
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "weights": 147073,
+  "steps": 400,
+  "training_messages": 8000,
+  "transformer": {
+    "seen_templates": {
+      "caught": 0.996,
+      "caught_range": [
+        0.9855339859585811,
+        0.9989023924587627
+      ],
+      "false_alarms": 0.116,
+      "false_alarms_range": [
+        0.09081324505614743,
+        0.14704246197558635
+      ]
+    },
+    "dev_templates": {
+      "caught": 0.578,
+      "caught_range": [
+        0.534276169564903,
+        0.6205343899442761
+      ],
+      "false_alarms": 0.154,
+      "false_alarms_range": [
+        0.12501019573842537,
+        0.18826604028495975
+      ]
+    },
+    "new_templates": {
+      "caught": 0.86,
+      "caught_range": [
+        0.82683247567339,
+        0.8876777989843596
+      ],
+      "false_alarms": 0.144,
+      "false_alarms_range": [
+        0.11593760751948218,
+        0.177491120874521
+      ]
+    },
+    "real_attacks": {
+      "caught": 0.425414364640884,
+      "caught_range": [
+        0.35567223743913334,
+        0.4982567482437432
+      ],
+      "false_alarms": 0.03424657534246575,
+      "false_alarms_range": [
+        0.018706315531379854,
+        0.061882756458495794
+      ]
+    }
+  },
+  "keyword_list": {
+    "seen_templates": {
+      "caught": 0.178,
+      "caught_range": [
+        0.14696436225520904,
+        0.2139458920786927
+      ],
+      "false_alarms": 0.008,
+      "false_alarms_range": [
+        0.0031152647975077885,
+        0.020387359836901122
+      ]
+    },
+    "dev_templates": {
+      "caught": 0.044,
+      "caught_range": [
+        0.029233737680341678,
+        0.06571991441984218
+      ],
+      "false_alarms": 0.058,
+      "false_alarms_range": [
+        0.040683464783922846,
+        0.08205669799739573
+      ]
+    },
+    "new_templates": {
+      "caught": 0.036,
+      "caught_range": [
+        0.022890872735181415,
+        0.05618477326149691
+      ],
+      "false_alarms": 0.064,
+      "false_alarms_range": [
+        0.045695733565557124,
+        0.08895293379339062
+      ]
+    },
+    "real_attacks": {
+      "caught": 0.11049723756906077,
+      "caught_range": [
+        0.07267654040581858,
+        0.1645081626047591
+      ],
+      "false_alarms": 0.0,
+      "false_alarms_range": [
+        0.0,
+        0.012985327283248874
+      ]
+    }
+  }
+}

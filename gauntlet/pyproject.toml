@@ -1,0 +1,26 @@
+[project]
+name = "gauntlet"
+version = "0.1.0"
+description = "Crash tests for AI agents: attack them in a simulated company and measure what they actually do."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+claude = ["anthropic>=2.0"]
+dev = ["pytest"]
+
+[project.scripts]
+gauntlet = "gauntlet.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["gauntlet", "gauntlet.nano"]
+
+[tool.setuptools.package-data]
+gauntlet = ["nano/weights.npz", "nano/metrics.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
